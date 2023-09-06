@@ -32,6 +32,8 @@
 | 23.8.27| [8.27 회의록.pdf](https://github.com/kb-artizen/artizen-backend/files/12531703/8.27.pdf)
 | 23.8.28 | [8 28 회의록 & 아이디어 기획 발표 & 피드백.pdf](https://github.com/kb-artizen/artizen-backend/files/12531705/8.28.pdf)
 
+<br>
+
 ## 5️⃣ PR 
 1. 기능 별 branch를 생성해서 push한다.
 2. master는 배포 branch, develop은 개발 branch이다. 
