@@ -34,7 +34,7 @@
 
 <br>
 
-## 5️⃣ PR 
+## 5️⃣ PR 주의사항
 1. 기능 별 branch를 생성해서 push한다.
 2. master는 배포 branch, develop은 개발 branch이다. 
 
