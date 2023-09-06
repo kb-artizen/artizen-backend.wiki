@@ -13,7 +13,7 @@
 | 이해연 | [@]()         |
 | 김가빈 | [@]()         |
 
-### 📑 문서
+## 📑 문서
 
 ***
 * 📒[클래스 다이어그램](https://drive.google.com/file/d/1mmEKr1lBFlN24oUn7sMUw8DK3CGq6Rbe/view?usp=sharing) <br>
