@@ -34,3 +34,7 @@ cloud.aws.s3.bucket.url=bucket\uC8FC\uC18C\uB97C\uC791\uC131\uD574\uC8FC\uC138\u
 spring.http.multipart.max-file-size=1024MB
 spring.http.multipart.max-request-size=1024MB
 ```
+
+
+# 관련 영상
+https://www.youtube.com/watch?v=9qABD8mf1w8
